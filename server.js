@@ -1,6 +1,5 @@
 import express from "express";
 import bodyParser from "body-parser";
-import fetch from "node-fetch";
 
 const app = express();
 app.use(bodyParser.json());
@@ -13,6 +12,9 @@ const knowledgeBase = {
   "hi": { text: "hello how can i help you?" },
   "hello": { text: "ஹலோ! உங்களுக்கு எப்படி உதவலாம்?" },
 };
+
+// 🔹 Dynamic import for node-fetch
+const fetch = (...args) => import('node-fetch').then(({ default: fetch }) => fetch(...args));
 
 // 🔹 Wikipedia
 async function fetchWikipedia(q) {
