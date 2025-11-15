@@ -11,6 +11,8 @@ const OPENAI_API_KEY = "sk-proj-l2p5-qj2NVTdqGnJVkAhf5BXZA2Ek2FklpUs8OaKfGisropU
 const knowledgeBase = {
   "who is your owner": { text: "TamilCyberZone's Owner Vathanaruban Shayarukshan" },
   "who are you": { text: "I'm T.C.Zone-ai i can answer to your all of the question" },
+  "hi": { text: "hi how can i help you?" },
+  "hello": { text: "hello how can i help you?" },
 };
 
 // 🔹 Dynamic import for node-fetch
@@ -126,4 +128,5 @@ app.post("/api/chat", async (req, res) => {
 
 const PORT = 3000;
 app.listen(PORT, () => console.log(`✅ Tamil Cyber Zone AI running → http://localhost:${PORT}`));
+
 
