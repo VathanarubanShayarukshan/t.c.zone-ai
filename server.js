@@ -7,6 +7,10 @@ app.use(express.static("public"));
 
 const OPENAI_API_KEY = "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"; // உங்கள் OpenAI API key
 
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, 'index.html'));
+});
+
 // 🧠 Local knowledge
 const knowledgeBase = {
   "who is your owner": { text: "TamilCyberZone's Owner Vathanaruban Shayarukshan" },
@@ -128,6 +132,7 @@ app.post("/api/chat", async (req, res) => {
 
 const PORT = 3000;
 app.listen(PORT, () => console.log(`✅ Tamil Cyber Zone AI running → http://localhost:${PORT}`));
+
 
 
 
