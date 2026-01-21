@@ -15,7 +15,7 @@ app.get('/', (req, res) => {
 const knowledgeBase = {
   "who is your owner": { text: "TamilCyberZone's Owner Vathanaruban Shayarukshan" },
   "who are you": { text: "I'm Stairo yourlloswerswer i can answer to your all of the question" },
-  "hi": { text: "hi how can i help you?" },
+  "hi": { text: "hi, how can i help you?" },
   "hello": { text: "hello how can i help you?" },
 };
 
@@ -132,6 +132,7 @@ app.post("/api/chat", async (req, res) => {
 
 const PORT = 3000;
 app.listen(PORT, () => console.log(`✅ Tamil Cyber Zone AI running → http://localhost:${PORT}`));
+
 
 
 
