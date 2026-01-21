@@ -57,7 +57,7 @@ async function fetchChatGPT(query) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        model: "GPT-4o-mini",
+        model: "gpt-4o-mini",
         messages: [
           { role: "system", content: "You are a multilingual helpful AI assistant." },
           { role: "user", content: query },
@@ -132,6 +132,7 @@ app.post("/api/chat", async (req, res) => {
 
 const PORT = 3000;
 app.listen(PORT, () => console.log(`✅ Tamil Cyber Zone AI running → http://localhost:${PORT}`));
+
 
 
 
